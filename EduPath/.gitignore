@@ -1,26 +1,14 @@
-# Dependencias
-node_modules/
-
-# Build de Vite
-dist/
-
-# Variables de entorno
+node_modules
+dist
 .env
-.env.*
-
-# Logs
-*.log
-
-# Cachés
-.vite/
-
-# IDEs
-.vscode/
-.idea/
-
-# Sistema operativo
+.env.local
 .DS_Store
-Thumbs.db
 
-# TypeScript
-*.tsbuildinfo
+frontend/node_modules
+frontend/dist
+
+backend/node_modules
+backend/dist
+backend/.env
+
+*.log
